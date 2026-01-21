@@ -34,7 +34,7 @@ public class Ohrm_AddEmployee {
 	   driver.locator("xpath =//span[normalize-space()='PIM']").click();
 	   System.out.println("Click on PIM");
 	   
-	   // Add Employee - Rahul, Sharma, Orahu
+	   // Add Employee
 	   driver.locator("xpath = //button[normalize-space()='Add']").click();
 	   System.out.println("Click on Add");
 	   Thread.sleep(2000);
